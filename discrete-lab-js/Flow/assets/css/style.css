@@ -1,0 +1,125 @@
+body {
+    background: #F5F5F7;
+    user-select: none;
+}
+
+/* Classes */
+
+.container {
+    max-width: 980px;
+}
+
+.mTop {
+    margin-top: 60px;
+}
+
+.selBox {
+    padding: 20px 0;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, .14);
+    color: #000000;
+    text-align: center;
+    font-size: 24px;
+    cursor: pointer;
+    background: #FFFFFF;
+    transition: all ease .4s;
+}
+
+.selBox:active {
+    box-shadow: none;
+}
+
+.disable {
+    pointer-events: none;
+    box-shadow: none;
+}
+
+.selected {
+    background: #000000;
+    color: #FFFFFF;
+}
+
+.selBox-center,
+.selBox-left {
+    margin-right: 20px;
+}
+
+.selBox-center,
+.selBox-right {
+    margin-left: 20px;
+}
+
+/* Ids */
+
+#workspace {
+    width: 100%;
+    height: 400px;
+    margin: auto;
+    display: block;
+    background: #FFFFFF;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, .14);
+}
+
+#workspace nav {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #000000;
+}
+
+#workspace .col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 320px;
+}
+
+#workspace .col-mid {
+    border-left: 1px solid #000000;
+    border-right: 1px solid #000000;
+    font-size: 30px;
+}
+
+.col-sel {
+    font-size: 24px;
+    padding: 15px;
+}
+
+.col-name,
+.col-score {
+    border-top: 1px solid #000000;
+    padding: 15px;
+    font-size: 18px;
+    transition: all ease .4s;
+}
+
+#you-box,
+#computer-box {
+    transition: all ease .4s;
+}
+
+.winner {
+    background: rgba(92, 234, 92, 0.41);
+}
+
+.losser {
+    background: rgba(255, 29, 29, 0.41);
+}
+
+.equal {
+    background: rgba(255, 195, 29, 0.41);
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 980px) {
+
+    .selBox-center,
+    .selBox-left,
+    .selBox-right {
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .control { box-shadow: 0 8px 40px rgba(0, 0, 0, .14); }
+}

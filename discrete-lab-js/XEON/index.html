@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap-reboot.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-grid.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>XEON | Classic Aracde Game</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div id="screen" class="gradient">
+                <div id="avatar"></div>
+                <div id="lemon"></div>
+                <div id="bomb"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="scoreLayout" id="scoreLayout">You have caught <span id="score">0</span> targets</div>
+            <div class="resetGame">
+                <div id="resetGame" class="gradient">Reset</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>GAME OVER</h1>
+            <div class="modal-body">
+                <p id="game-over-message"></p>
+            </div>
+            <span class="close">&times;</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/index.js"></script>
+</body>
+
+</html>
